@@ -73,7 +73,7 @@
 
 ### GitHub languages
 
-![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=lifeqsoll&layout=compact&hide_border=true&langs_count=8&theme=transparent)
+![Top languages](https://github-stats-extended.vercel.app/api/top-langs/?username=lifeqsoll&layout=compact&hide_border=true&langs_count=8&theme=transparent)
 
 ---
 
