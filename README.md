@@ -22,9 +22,9 @@
 
 #### 1. SysSpectogram — host defense as computer vision
 
-**[SysSpectogram](https://github.com/lifeqsoll/SysSpectogram)** **v1.3.0** - self-hosted Linux / VPS guard. Host telemetry becomes a spectrogram-like image for a small **CNN** (+ Isolation Forest); VPS runs **ONNX**, training stays elsewhere. Also works without ML: perimeter, Rust/eBPF agent, Telegram, Tauri Control Center (AppImage/deb). **v1.2** adds **Fleet**: many VPS from one laptop over SSH + device token (no public control API).
+**[SysSpectogram](https://github.com/lifeqsoll/SysSpectogram)** **v1.5.0** — self-hosted Linux / VPS guard. Host telemetry becomes a spectrogram-like image for a small **CNN** (+ Isolation Forest); default host path prefers **ONNX** (metrics-only without artifacts; training stays on a builder). Also strong without ML: SSH perimeter (per-source scans), Rust agent with **eBPF** in the musl release build, Telegram (`/notify` filters, optional localhost Bot API proxy), nft bans via helper, Tauri Control Center (AppImage/deb). **guard-core** can run live RuleEngine / risk over a Unix socket. **Fleet**: many VPS from one laptop over SSH + device token (no public control API).
 
-![Version](https://img.shields.io/badge/Version-v1.3.0-2EA44F?style=flat-square)
+![Version](https://img.shields.io/badge/Version-v1.5.0-2EA44F?style=flat-square)
 [![Repo](https://img.shields.io/badge/GitHub-SysSpectogram-181717?style=flat-square&logo=github)](https://github.com/lifeqsoll/SysSpectogram)
 [![Release](https://img.shields.io/github/v/release/lifeqsoll/SysSpectogram?style=flat-square)](https://github.com/lifeqsoll/SysSpectogram/releases)
 [![Demo](https://img.shields.io/badge/Live_demo-Pages-0588C6?style=flat-square)](https://lifeqsoll.github.io/SysSpectogram/demo/)
@@ -68,6 +68,7 @@
 ![Tauri](https://img.shields.io/badge/Tauri-24C8DB?style=flat-square&logo=tauri&logoColor=white)
 ![eBPF](https://img.shields.io/badge/eBPF_Aya-E95420?style=flat-square&logo=linux&logoColor=white)
 ![Pydantic](https://img.shields.io/badge/Pydantic-E92063?style=flat-square)
+![nftables](https://img.shields.io/badge/nftables-1F6FEB?style=flat-square)
 
 ---
 
