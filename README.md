@@ -2,7 +2,10 @@
   <img src="./banner.gif" width="100%" alt="Profile animation" />
   <br/><br/>
   <a href="https://github.com/lifeqsoll">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=FFFFFF&center=true&vCenter=true&width=600&lines=Hi!+I'm+lifeqsoll;AI+%26+ML+Developer;Deep+Learning+%7C+Computer+Vision;Cybersecurity+%26+Systems+Engineering" alt="Typing SVG" />
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=FFFFFF&center=true&vCenter=true&width=600&lines=Hi!+I'm+lifeqsoll;AI+%26+ML+Developer;Deep+Learning+%7C+Computer+Vision;Cybersecurity+%26+Systems+Engineering" />
+      <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=24292F&center=true&vCenter=true&width=600&lines=Hi!+I'm+lifeqsoll;AI+%26+ML+Developer;Deep+Learning+%7C+Computer+Vision;Cybersecurity+%26+Systems+Engineering" alt="Typing SVG" />
+    </picture>
   </a>
 </div>
 
