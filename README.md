@@ -199,8 +199,8 @@ An actively developed, independent Rust-based port of Minecraft 1.5.2 for the So
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api/top-langs/?username=lifeqsoll&layout=compact&hide_border=true&langs_count=8&theme=transparent&title_color=FFFFFF&text_color=E6EDF3&v=3" />
-    <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=lifeqsoll&layout=compact&hide_border=true&langs_count=8&theme=transparent&title_color=24292F&text_color=24292F&v=3" alt="Top languages" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api/top-langs/?username=lifeqsoll&layout=compact&hide_border=true&langs_count=8&theme=transparent&title_color=FFFFFF&text_color=E6EDF3&v=4" />
+    <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=lifeqsoll&layout=compact&hide_border=true&langs_count=8&theme=transparent&title_color=24292F&text_color=24292F&v=4" alt="Top languages" />
   </picture>
 </div>
 
