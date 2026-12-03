@@ -110,8 +110,7 @@ Features a **CLI**, **Bubble Tea TUI**, local web dashboard, **SQLite** persiste
 
 ### GitHub Languages
 
-![Top languages](https://github-stats-extended.vercel.app/api/top-langs/?username=lifeqsoll&layout=compact&hide_border=true&langs_count=8&theme=transparent)
-
+![Top languages](https://github-stats-extended.vercel.app/api/top-langs/?username=lifeqsoll&layout=compact&hide_border=true&langs_count=8&theme=transparent&cache_seconds=21600&v=2)
 ---
 
 ### Contact
