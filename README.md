@@ -13,11 +13,13 @@
 
 ---
 
-## About Me
+<h2 align="center">About Me</h2>
 
-High school student and developer working at the intersection of artificial intelligence, computer vision, Linux security, and systems engineering. I build tools that connect machine learning research with practical software, with an emphasis on explainability, local-first workflows, and reliable automation.
+<p align="center">
+  High school student and developer working at the intersection of artificial intelligence, computer vision, Linux security, and systems engineering. I build tools that connect machine learning research with practical software, with an emphasis on explainability, local-first workflows, and reliable automation.
+</p>
 
-### Research Interests
+<h3 align="center">Research Interests</h3>
 
 - Deep learning, computer vision, and vision-language models (CLIP)
 - Explainable AI, image forensics, and multimodal signal fusion
@@ -25,7 +27,7 @@ High school student and developer working at the intersection of artificial inte
 - Linux security, eBPF, and infrastructure intelligence
 - Systems engineering and security automation
 
-## Achievements
+<h2 align="center">Achievements</h2>
 
 | Competition | Result |
 | :--- | :--- |
@@ -34,24 +36,30 @@ High school student and developer working at the intersection of artificial inte
 
 ---
 
-## Featured Projects
+<h2 align="center">Featured Projects</h2>
 
-### 01 / [SysSpectogram](https://github.com/lifeqsoll/SysSpectogram)
+<h3 align="center">01 / <a href="https://github.com/lifeqsoll/SysSpectogram">SysSpectogram</a></h3>
 
-*Host defense · Machine learning · Linux security*
+<p align="center"><em>Host defense · Machine learning · Linux security</em></p>
 
-[![Stars](https://img.shields.io/github/stars/lifeqsoll/SysSpectogram?style=flat-square&color=586069)](https://github.com/lifeqsoll/SysSpectogram/stargazers)
-[![Release](https://img.shields.io/github/v/release/lifeqsoll/SysSpectogram?style=flat-square&color=238636)](https://github.com/lifeqsoll/SysSpectogram/releases)
-[![License](https://img.shields.io/github/license/lifeqsoll/SysSpectogram?style=flat-square&color=586069)](https://github.com/lifeqsoll/SysSpectogram/blob/main/LICENSE)
-![Last commit](https://img.shields.io/github/last-commit/lifeqsoll/SysSpectogram?style=flat-square&color=586069)
+<p align="center">
+  <a href="https://github.com/lifeqsoll/SysSpectogram/stargazers"><img src="https://img.shields.io/github/stars/lifeqsoll/SysSpectogram?style=flat-square&amp;color=586069" alt="Stars" /></a>
+  <a href="https://github.com/lifeqsoll/SysSpectogram/releases"><img src="https://img.shields.io/github/v/release/lifeqsoll/SysSpectogram?style=flat-square&amp;color=238636" alt="Release" /></a>
+  <a href="https://github.com/lifeqsoll/SysSpectogram/blob/main/LICENSE"><img src="https://img.shields.io/github/license/lifeqsoll/SysSpectogram?style=flat-square&amp;color=586069" alt="License" /></a>
+  <img src="https://img.shields.io/github/last-commit/lifeqsoll/SysSpectogram?style=flat-square&amp;color=586069" alt="Last commit" />
+</p>
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Rust](https://img.shields.io/badge/Rust-24292F?style=flat-square&logo=rust&logoColor=white)
-![ONNX](https://img.shields.io/badge/ONNX-005CED?style=flat-square&logo=onnx&logoColor=white)
-![eBPF](https://img.shields.io/badge/eBPF-E95420?style=flat-square)
-![Tauri](https://img.shields.io/badge/Tauri-24C8DB?style=flat-square&logo=tauri&logoColor=white)
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&amp;logo=python&amp;logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/Rust-24292F?style=flat-square&amp;logo=rust&amp;logoColor=white" alt="Rust" />
+  <img src="https://img.shields.io/badge/ONNX-005CED?style=flat-square&amp;logo=onnx&amp;logoColor=white" alt="ONNX" />
+  <img src="https://img.shields.io/badge/eBPF-E95420?style=flat-square" alt="eBPF" />
+  <img src="https://img.shields.io/badge/Tauri-24C8DB?style=flat-square&amp;logo=tauri&amp;logoColor=white" alt="Tauri" />
+</p>
 
-Self-hosted security and anomaly detection for Linux servers and VPS. Host telemetry is transformed into spectrogram-like representations for a lightweight CNN and Isolation Forest, with ONNX inference and a metrics-only fallback.
+<p align="center">
+  Self-hosted security and anomaly detection for Linux servers and VPS. Host telemetry is transformed into spectrogram-like representations for a lightweight CNN and Isolation Forest, with ONNX inference and a metrics-only fallback.
+</p>
 
 **Key features**
 
@@ -60,25 +68,33 @@ Self-hosted security and anomaly detection for Linux servers and VPS. Host telem
 - Event correlation, incident timelines with source attribution, and opt-in privacy-filtered evidence bundles.
 - Tauri Control Center, SSH-based Fleet Center, and Rust guard-core for live rule and risk evaluation.
 
-**[Repository](https://github.com/lifeqsoll/SysSpectogram)** · [Website](https://lifeqsoll.github.io/SysSpectogram/) · [Live demo](https://lifeqsoll.github.io/SysSpectogram/demo/) · [Releases](https://github.com/lifeqsoll/SysSpectogram/releases)
+<p align="center">
+  <strong><a href="https://github.com/lifeqsoll/SysSpectogram">Repository</a></strong> · <a href="https://lifeqsoll.github.io/SysSpectogram/">Website</a> · <a href="https://lifeqsoll.github.io/SysSpectogram/demo/">Live demo</a> · <a href="https://github.com/lifeqsoll/SysSpectogram/releases">Releases</a>
+</p>
 
 ---
 
-### 02 / [PENTAGRA](https://github.com/lifeqsoll/pentagra)
+<h3 align="center">02 / <a href="https://github.com/lifeqsoll/pentagra">PENTAGRA</a></h3>
 
-*Security research · Infrastructure intelligence · Local-first tooling*
+<p align="center"><em>Security research · Infrastructure intelligence · Local-first tooling</em></p>
 
-[![Stars](https://img.shields.io/github/stars/lifeqsoll/pentagra?style=flat-square&color=586069)](https://github.com/lifeqsoll/pentagra/stargazers)
-![Status](https://img.shields.io/badge/Status-Active_development-D29922?style=flat-square)
-![Last commit](https://img.shields.io/github/last-commit/lifeqsoll/pentagra?style=flat-square&color=586069)
+<p align="center">
+  <a href="https://github.com/lifeqsoll/pentagra/stargazers"><img src="https://img.shields.io/github/stars/lifeqsoll/pentagra?style=flat-square&amp;color=586069" alt="Stars" /></a>
+  <img src="https://img.shields.io/badge/Status-Active_development-D29922?style=flat-square" alt="Status" />
+  <img src="https://img.shields.io/github/last-commit/lifeqsoll/pentagra?style=flat-square&amp;color=586069" alt="Last commit" />
+</p>
 
-![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
-![Bubble Tea](https://img.shields.io/badge/Bubble_Tea-FF75B7?style=flat-square)
-![Sigma.js](https://img.shields.io/badge/Sigma.js-6D28D9?style=flat-square)
-![Graphology](https://img.shields.io/badge/Graphology-4338CA?style=flat-square)
+<p align="center">
+  <img src="https://img.shields.io/badge/Go-00ADD8?style=flat-square&amp;logo=go&amp;logoColor=white" alt="Go" />
+  <img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&amp;logo=sqlite&amp;logoColor=white" alt="SQLite" />
+  <img src="https://img.shields.io/badge/Bubble_Tea-FF75B7?style=flat-square" alt="Bubble Tea" />
+  <img src="https://img.shields.io/badge/Sigma.js-6D28D9?style=flat-square" alt="Sigma.js" />
+  <img src="https://img.shields.io/badge/Graphology-4338CA?style=flat-square" alt="Graphology" />
+</p>
 
-Go-based workspace for authorized security assessments, combining asset inventory, evidence management, infrastructure visualization, and reporting in a local environment.
+<p align="center">
+  Go-based workspace for authorized security assessments, combining asset inventory, evidence management, infrastructure visualization, and reporting in a local environment.
+</p>
 
 **Key features**
 
@@ -87,24 +103,32 @@ Go-based workspace for authorized security assessments, combining asset inventor
 - Persistent assessment history, result comparison, and linked Markdown research notes.
 - CLI, Bubble Tea TUI, local web dashboard, and evidence-driven reporting.
 
-**[Repository](https://github.com/lifeqsoll/pentagra)** · [Documentation](https://github.com/lifeqsoll/pentagra/tree/main/docs)
+<p align="center">
+  <strong><a href="https://github.com/lifeqsoll/pentagra">Repository</a></strong> · <a href="https://github.com/lifeqsoll/pentagra/tree/main/docs">Documentation</a>
+</p>
 
 ---
 
-### 03 / [Gavel AI](https://github.com/lifeqsoll/gavel-ai)
+<h3 align="center">03 / <a href="https://github.com/lifeqsoll/gavel-ai">Gavel AI</a></h3>
 
-*Computer vision · Multimodal AI · Image forensics*
+<p align="center"><em>Computer vision · Multimodal AI · Image forensics</em></p>
 
-[![Stars](https://img.shields.io/github/stars/lifeqsoll/gavel-ai?style=flat-square&color=586069)](https://github.com/lifeqsoll/gavel-ai/stargazers)
-![License](https://img.shields.io/github/license/lifeqsoll/gavel-ai?style=flat-square&color=586069)
-![Last commit](https://img.shields.io/github/last-commit/lifeqsoll/gavel-ai?style=flat-square&color=586069)
+<p align="center">
+  <a href="https://github.com/lifeqsoll/gavel-ai/stargazers"><img src="https://img.shields.io/github/stars/lifeqsoll/gavel-ai?style=flat-square&amp;color=586069" alt="Stars" /></a>
+  <img src="https://img.shields.io/github/license/lifeqsoll/gavel-ai?style=flat-square&amp;color=586069" alt="License" />
+  <img src="https://img.shields.io/github/last-commit/lifeqsoll/gavel-ai?style=flat-square&amp;color=586069" alt="Last commit" />
+</p>
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![OpenCLIP](https://img.shields.io/badge/OpenCLIP-7C3AED?style=flat-square)
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
-![Gradio](https://img.shields.io/badge/Gradio-F97316?style=flat-square)
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&amp;logo=python&amp;logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/OpenCLIP-7C3AED?style=flat-square" alt="OpenCLIP" />
+  <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&amp;logo=opencv&amp;logoColor=white" alt="OpenCV" />
+  <img src="https://img.shields.io/badge/Gradio-F97316?style=flat-square" alt="Gradio" />
+</p>
 
-Geometric Analysis & Verification Ensemble — an explainable image analysis project that looks for signs of AI-generated content rather than issuing a definitive fake/real verdict.
+<p align="center">
+  Geometric Analysis &amp; Verification Ensemble — an explainable image analysis project that looks for signs of AI-generated content rather than issuing a definitive fake/real verdict.
+</p>
 
 **Key features**
 
@@ -113,24 +137,32 @@ Geometric Analysis & Verification Ensemble — an explainable image analysis pro
 - Inspectable fusion of individual forensic signals.
 - Interactive Gradio interface and structured Evidence JSON output.
 
-**[Repository](https://github.com/lifeqsoll/gavel-ai)**
+<p align="center">
+  <strong><a href="https://github.com/lifeqsoll/gavel-ai">Repository</a></strong>
+</p>
 
 ---
 
-### 04 / [RustCraft-PSP](https://github.com/lifeqsoll/rustcraft-psp)
+<h3 align="center">04 / <a href="https://github.com/lifeqsoll/rustcraft-psp">RustCraft-PSP</a></h3>
 
-*Game development · Voxel engines · Rust · PSP homebrew*
+<p align="center"><em>Game development · Voxel engines · Rust · PSP homebrew</em></p>
 
-[![Stars](https://img.shields.io/github/stars/lifeqsoll/rustcraft-psp?style=flat-square&color=586069)](https://github.com/lifeqsoll/rustcraft-psp/stargazers)
-![Status](https://img.shields.io/badge/Status-Active_development-D29922?style=flat-square)
-![License](https://img.shields.io/github/license/lifeqsoll/rustcraft-psp?style=flat-square&color=586069)
-![Last commit](https://img.shields.io/github/last-commit/lifeqsoll/rustcraft-psp?style=flat-square&color=586069)
+<p align="center">
+  <a href="https://github.com/lifeqsoll/rustcraft-psp/stargazers"><img src="https://img.shields.io/github/stars/lifeqsoll/rustcraft-psp?style=flat-square&amp;color=586069" alt="Stars" /></a>
+  <img src="https://img.shields.io/badge/Status-Active_development-D29922?style=flat-square" alt="Status" />
+  <img src="https://img.shields.io/github/license/lifeqsoll/rustcraft-psp?style=flat-square&amp;color=586069" alt="License" />
+  <img src="https://img.shields.io/github/last-commit/lifeqsoll/rustcraft-psp?style=flat-square&amp;color=586069" alt="Last commit" />
+</p>
 
-![Rust](https://img.shields.io/badge/Rust-24292F?style=flat-square&logo=rust&logoColor=white)
-![Platform](https://img.shields.io/badge/Platform-Sony_PSP-003791?style=flat-square&logo=playstation&logoColor=white)
-![Target](https://img.shields.io/badge/Target-Minecraft_1.5.2-548C2F?style=flat-square)
+<p align="center">
+  <img src="https://img.shields.io/badge/Rust-24292F?style=flat-square&amp;logo=rust&amp;logoColor=white" alt="Rust" />
+  <img src="https://img.shields.io/badge/Platform-Sony_PSP-003791?style=flat-square&amp;logo=playstation&amp;logoColor=white" alt="Platform" />
+  <img src="https://img.shields.io/badge/Target-Minecraft_1.5.2-548C2F?style=flat-square" alt="Target" />
+</p>
 
-An actively developed, independent Rust-based port of Minecraft 1.5.2 for the Sony PlayStation Portable. The long-term goal is a full-featured recreation of the original game on PSP hardware, rather than a simplified voxel sandbox.
+<p align="center">
+  An actively developed, independent Rust-based port of Minecraft 1.5.2 for the Sony PlayStation Portable. The long-term goal is a full-featured recreation of the original game on PSP hardware, rather than a simplified voxel sandbox.
+</p>
 
 **Development goals**
 
@@ -140,62 +172,74 @@ An actively developed, independent Rust-based port of Minecraft 1.5.2 for the So
 - Survival, creative mode, crafting, entities, and other core gameplay systems.
 - Performance and memory optimization for the PSP's constrained hardware.
 
-**[Repository](https://github.com/lifeqsoll/rustcraft-psp)** · [Documentation](https://github.com/lifeqsoll/rustcraft-psp/tree/main/docs) · [Development status](https://github.com/lifeqsoll/rustcraft-psp/blob/main/STATUS.md)
+<p align="center">
+  <strong><a href="https://github.com/lifeqsoll/rustcraft-psp">Repository</a></strong> · <a href="https://github.com/lifeqsoll/rustcraft-psp/tree/main/docs">Documentation</a> · <a href="https://github.com/lifeqsoll/rustcraft-psp/blob/main/STATUS.md">Development status</a>
+</p>
 
 ---
 
-## Technical Expertise
+<h2 align="center">Technical Expertise</h2>
 
-**Languages**
+<h3 align="center">Languages</h3>
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
-![Rust](https://img.shields.io/badge/Rust-24292F?style=flat-square&logo=rust&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-003B57?style=flat-square&logo=sqlite&logoColor=white)
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&amp;logo=python&amp;logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/Go-00ADD8?style=flat-square&amp;logo=go&amp;logoColor=white" alt="Go" />
+  <img src="https://img.shields.io/badge/Rust-24292F?style=flat-square&amp;logo=rust&amp;logoColor=white" alt="Rust" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&amp;logo=typescript&amp;logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/SQL-003B57?style=flat-square&amp;logo=sqlite&amp;logoColor=white" alt="SQL" />
+</p>
 
-**Machine Learning & Computer Vision**
+<h3 align="center">Machine Learning &amp; Computer Vision</h3>
 
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
-![Scikit--Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
-![ONNX](https://img.shields.io/badge/ONNX-005CED?style=flat-square&logo=onnx&logoColor=white)
-![OpenCLIP / CLIP](https://img.shields.io/badge/OpenCLIP_%2F_CLIP-7C3AED?style=flat-square)
-![MediaPipe](https://img.shields.io/badge/MediaPipe-009688?style=flat-square)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
-![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
+<p align="center">
+  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&amp;logo=pytorch&amp;logoColor=white" alt="PyTorch" />
+  <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&amp;logo=opencv&amp;logoColor=white" alt="OpenCV" />
+  <img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat-square&amp;logo=scikit-learn&amp;logoColor=white" alt="Scikit--Learn" />
+  <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&amp;logo=pandas&amp;logoColor=white" alt="Pandas" />
+  <img src="https://img.shields.io/badge/ONNX-005CED?style=flat-square&amp;logo=onnx&amp;logoColor=white" alt="ONNX" />
+  <img src="https://img.shields.io/badge/OpenCLIP_%2F_CLIP-7C3AED?style=flat-square" alt="OpenCLIP / CLIP" />
+  <img src="https://img.shields.io/badge/MediaPipe-009688?style=flat-square" alt="MediaPipe" />
+  <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&amp;logo=numpy&amp;logoColor=white" alt="NumPy" />
+  <img src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat-square&amp;logo=huggingface&amp;logoColor=black" alt="Hugging Face" />
+</p>
 
-**Cybersecurity & Systems**
+<h3 align="center">Cybersecurity &amp; Systems</h3>
 
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-![eBPF / Aya](https://img.shields.io/badge/eBPF_%2F_Aya-E95420?style=flat-square)
-![nftables](https://img.shields.io/badge/nftables-1F6FEB?style=flat-square)
-![Nmap](https://img.shields.io/badge/Nmap-345B8C?style=flat-square)
-![Nuclei](https://img.shields.io/badge/Nuclei-0E7490?style=flat-square)
-![ProjectDiscovery](https://img.shields.io/badge/ProjectDiscovery-111827?style=flat-square)
+<p align="center">
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&amp;logo=linux&amp;logoColor=black" alt="Linux" />
+  <img src="https://img.shields.io/badge/eBPF_%2F_Aya-E95420?style=flat-square" alt="eBPF / Aya" />
+  <img src="https://img.shields.io/badge/nftables-1F6FEB?style=flat-square" alt="nftables" />
+  <img src="https://img.shields.io/badge/Nmap-345B8C?style=flat-square" alt="Nmap" />
+  <img src="https://img.shields.io/badge/Nuclei-0E7490?style=flat-square" alt="Nuclei" />
+  <img src="https://img.shields.io/badge/ProjectDiscovery-111827?style=flat-square" alt="ProjectDiscovery" />
+</p>
 
-**Data, Graphs & Interfaces**
+<h3 align="center">Data, Graphs &amp; Interfaces</h3>
 
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
-![Sigma.js](https://img.shields.io/badge/Sigma.js-6D28D9?style=flat-square)
-![Graphology](https://img.shields.io/badge/Graphology-4338CA?style=flat-square)
-![Bubble Tea](https://img.shields.io/badge/Bubble_Tea-FF75B7?style=flat-square)
-![Cobra](https://img.shields.io/badge/Cobra-00ADD8?style=flat-square)
-![Gradio](https://img.shields.io/badge/Gradio-F97316?style=flat-square)
-![Svelte](https://img.shields.io/badge/Svelte-FF3E00?style=flat-square&logo=svelte&logoColor=white)
-![Tauri](https://img.shields.io/badge/Tauri-24C8DB?style=flat-square&logo=tauri&logoColor=white)
-![Pydantic](https://img.shields.io/badge/Pydantic-E92063?style=flat-square)
+<p align="center">
+  <img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&amp;logo=sqlite&amp;logoColor=white" alt="SQLite" />
+  <img src="https://img.shields.io/badge/Sigma.js-6D28D9?style=flat-square" alt="Sigma.js" />
+  <img src="https://img.shields.io/badge/Graphology-4338CA?style=flat-square" alt="Graphology" />
+  <img src="https://img.shields.io/badge/Bubble_Tea-FF75B7?style=flat-square" alt="Bubble Tea" />
+  <img src="https://img.shields.io/badge/Cobra-00ADD8?style=flat-square" alt="Cobra" />
+  <img src="https://img.shields.io/badge/Gradio-F97316?style=flat-square" alt="Gradio" />
+  <img src="https://img.shields.io/badge/Svelte-FF3E00?style=flat-square&amp;logo=svelte&amp;logoColor=white" alt="Svelte" />
+  <img src="https://img.shields.io/badge/Tauri-24C8DB?style=flat-square&amp;logo=tauri&amp;logoColor=white" alt="Tauri" />
+  <img src="https://img.shields.io/badge/Pydantic-E92063?style=flat-square" alt="Pydantic" />
+</p>
 
-**Development & Infrastructure**
+<h3 align="center">Development &amp; Infrastructure</h3>
 
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![esbuild](https://img.shields.io/badge/esbuild-FFCF00?style=flat-square&logo=esbuild&logoColor=white)
+<p align="center">
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&amp;logo=docker&amp;logoColor=white" alt="Docker" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&amp;logo=git&amp;logoColor=white" alt="Git" />
+  <img src="https://img.shields.io/badge/esbuild-FFCF00?style=flat-square&amp;logo=esbuild&amp;logoColor=white" alt="esbuild" />
+</p>
 
 ---
 
-## GitHub Analytics
+<h2 align="center">GitHub Analytics</h2>
 
 <div align="center">
   <picture>
@@ -206,9 +250,11 @@ An actively developed, independent Rust-based port of Minecraft 1.5.2 for the So
 
 ---
 
-## Contact
+<h2 align="center">Contact</h2>
 
-[![Website](https://img.shields.io/badge/Website-24292F?style=flat-square&logo=githubpages&logoColor=white)](https://lifeqsoll.github.io/bio/)
-[![Telegram](https://img.shields.io/badge/Telegram-26A5E4?style=flat-square&logo=telegram&logoColor=white)](https://t.me/emosensei)
-[![X](https://img.shields.io/badge/X-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/lifeqsoll)
-[![Email](https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:lifeqsoll@gmail.com)
+<p align="center">
+  <a href="https://lifeqsoll.github.io/bio/"><img src="https://img.shields.io/badge/Website-24292F?style=flat-square&amp;logo=githubpages&amp;logoColor=white" alt="Website" /></a>
+  <a href="https://t.me/emosensei"><img src="https://img.shields.io/badge/Telegram-26A5E4?style=flat-square&amp;logo=telegram&amp;logoColor=white" alt="Telegram" /></a>
+  <a href="https://x.com/lifeqsoll"><img src="https://img.shields.io/badge/X-000000?style=flat-square&amp;logo=x&amp;logoColor=white" alt="X" /></a>
+  <a href="mailto:lifeqsoll@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=flat-square&amp;logo=gmail&amp;logoColor=white" alt="Email" /></a>
+</p>
