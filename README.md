@@ -144,7 +144,7 @@
       </p>
       <p align="center">
         <img src="https://img.shields.io/badge/Rust-24292F?style=flat-square&amp;logo=rust&amp;logoColor=white" alt="Rust" />
-        <img src="https://img.shields.io/badge/Platform-Sony_PSP-003791?style=flat-square&amp;logo=playstation&amp;logoColor=white" alt="Sony PSP" />
+        <img src="https://img.shields.io/badge/Platform-Sony_PSP-003791?style=flat-square&amp;logo=playstationportable&amp;logoColor=white" alt="Sony PSP" />
         <img src="https://img.shields.io/badge/Target-Minecraft_1.5.2-548C2F?style=flat-square" alt="Minecraft 1.5.2" />
       </p>
       <p>
