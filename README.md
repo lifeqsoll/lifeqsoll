@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://raw.githubusercontent.com/lifeqsoll/lifeqsoll/main/banner.gif" width="100%" alt="Profile animation" />
+  <img src="https://raw.githubusercontent.com/lifeqsoll/lifeqsoll/main/lain.gif" width="100%" alt="Profile animation" />
   <br/><br/>
   <a href="https://github.com/lifeqsoll">
     <picture>
